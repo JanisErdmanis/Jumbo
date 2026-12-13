@@ -43,7 +43,7 @@ jobs:
           version: '1.13'
       - uses: julia-actions/cache@v1
       - name: Install dependencies
-        run: julia --project=meta -e 'using Pkg; Pkg.instantiate()'
+        run: julia --project=meta -e 'using Pkg; Pkg.instantiate(); Pkg.build()'
       - name: Build
         env: 
           PASSWORD: ${{ matrix.os == 'macos' && secrets.MACOS_PFX_PASSWORD || matrix.os == 'windows' && secrets.WINDOWS_PFX_PASSWORD || '' }}
