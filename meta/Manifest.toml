@@ -1,14 +1,13 @@
 # This file is machine-generated - editing it directly is not advised
 
-julia_version = "1.13.4"
+julia_version = "1.13.5"
 manifest_format = "2.1"
-project_hash = "a2fbebd2f2729ae11734b817586b56d0eec75648"
+project_hash = "6f9b47004073e0faf5fb1f9f7e6b7bc9facaf5bf"
 
 [[deps.AppBundler]]
 deps = ["AppEnv", "Artifacts", "CodecZlib", "DmgPack", "Downloads", "IconTools", "LibGit2", "Libdl", "MsixPack", "Mustache", "Pkg", "Printf", "Scratch", "TOML", "Tar", "UUIDs", "squashfs_tools_jll"]
-git-tree-sha1 = "1d3a72e0c0bcb08ebdea8c015282d742e06b0f12"
-repo-rev = "appbundler-integration"
-repo-url = "https://github.com/PeaceFounder/AppBundler.jl"
+git-tree-sha1 = "27dde6129b25b8afe23786c6792d97abe80a0a07"
+registries = "General"
 uuid = "40eb83ae-c93a-480c-8f39-f018b568f472"
 version = "1.3.0"
 
@@ -119,7 +118,8 @@ version = "1.11.0"
 
 [[deps.DmgPack]]
 deps = ["AppBundlerUtils_jll", "Artifacts", "Base64", "Dates", "IconTools", "Random", "Unicode", "Xorriso_jll", "libdmg_hfsplus_jll", "rcodesign_jll"]
-path = "../../../../.julia/packages/AppBundler/M3f0T/DmgPack"
+git-tree-sha1 = "8c45a6f4b25a6cc0761be3918ba1f83b503e9a3f"
+registries = "General"
 uuid = "6e7a0f3b-cf71-4857-a6ad-67c765e2dd4a"
 version = "0.2.1"
 
@@ -141,7 +141,8 @@ version = "0.8.6"
 
 [[deps.IconTools]]
 deps = ["ColorTypes", "ColorVectorSpace", "Colors", "FixedPointNumbers", "PNGFiles", "resvg_jll"]
-path = "../../../../.julia/packages/AppBundler/M3f0T/IconTools"
+git-tree-sha1 = "0c1b5c92a77bac41cc998ce00bd31642e09ff9ed"
+registries = "General"
 uuid = "16dc48d6-ba94-4448-aa2d-4d14f88e6f7d"
 version = "0.2.0"
 
@@ -205,7 +206,7 @@ version = "1.0.0"
 [[deps.LibCURL_jll]]
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "LibSSH2_jll", "Libdl", "OpenSSL_jll", "Zlib_jll", "Zstd_jll", "nghttp2_jll"]
 uuid = "deac9b47-8bc7-5906-a0fe-35ac56dc84c0"
-version = "8.22.0+0"
+version = "8.23.0+0"
 
 [[deps.LibGit2]]
 deps = ["LibGit2_jll", "NetworkOptions", "Printf", "SHA"]
@@ -276,11 +277,12 @@ version = "0.3.4"
 
 [[deps.MozillaCACerts_jll]]
 uuid = "14a3606d-f60d-562e-9121-12d972cd8159"
-version = "2026.11.5"
+version = "2026.12.3"
 
 [[deps.MsixPack]]
 deps = ["Base64", "IconTools", "Makemsix_jll", "OpenSSL_CLI_jll", "Random", "Scratch", "osslsigncode_jll", "p7zip_jll"]
-path = "../../../../.julia/packages/AppBundler/M3f0T/MsixPack"
+git-tree-sha1 = "9c147232c054014f05690698b4f1d25e1527575a"
+registries = "General"
 uuid = "fb5169a5-ac7d-46ee-b29c-4250b9f3d1ce"
 version = "0.1.0"
 
@@ -329,7 +331,7 @@ version = "3.5.9+0"
 [[deps.OpenSSL_jll]]
 deps = ["Artifacts", "Libdl"]
 uuid = "458c3c95-2e84-50aa-8efc-19380b2a3a95"
-version = "3.5.8+0"
+version = "3.5.10+0"
 
 [[deps.OrderedCollections]]
 git-tree-sha1 = "05f45c2e0de6259db764adbfd2f1dc6d3f8de13c"
@@ -340,7 +342,7 @@ version = "2.0.1"
 [[deps.PCRE2_jll]]
 deps = ["Artifacts", "Libdl"]
 uuid = "efcefdf7-47ab-520b-bdef-62a2eaa19f15"
-version = "10.47.0+0"
+version = "10.49.1+0"
 
 [[deps.PNGFiles]]
 deps = ["Base64", "CEnum", "ImageCore", "IndirectArrays", "OffsetArrays", "libpng_jll"]
@@ -516,12 +518,12 @@ version = "1.5.6+0"
 [[deps.Zlib_jll]]
 deps = ["Libdl"]
 uuid = "83775a58-1f1d-513f-b197-d71354ab007a"
-version = "1.3.2+0"
+version = "1.4.0+0"
 
 [[deps.Zstd_jll]]
 deps = ["CompilerSupportLibraries_jll", "Libdl"]
 uuid = "3161d3a3-bdf6-5164-811a-617609db77b4"
-version = "1.5.7+1"
+version = "1.6.0+1"
 
 [[deps.acl_jll]]
 deps = ["Artifacts", "Attr_jll", "JLLWrappers", "Libdl"]
